@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "env-guard"
+version = "0.1.0"
+description = "Zero-dependency .env secret scanner, drift checker & validator CLI with JSON and SARIF output."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Orcunboyuk" }]
+keywords = ["dotenv", "env", "security", "secrets", "scanner", "sarif", "cli", "devsecops"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/Orcunboyuk/env-guard"
+Repository = "https://github.com/Orcunboyuk/env-guard"
+
+[project.scripts]
+env-guard = "env_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
